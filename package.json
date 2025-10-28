@@ -1,0 +1,19 @@
+{
+  "name": "cdmis-deployment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install": "cd 'CDMIS LOG IN PAGE' && npm install",
+    "build": "cd 'CDMIS LOG IN PAGE' && npm run build",
+    "start": "cd 'CDMIS LOG IN PAGE' && node server/server.js",
+    "dev": "cd 'CDMIS LOG IN PAGE' && npm run dev",
+    "postinstall": "cd 'CDMIS LOG IN PAGE' && npm install"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
